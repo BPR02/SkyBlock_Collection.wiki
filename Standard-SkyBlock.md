@@ -1,4 +1,4 @@
-The skyvoid_standard_skyblock data pack generates a standard skyblock island at the world spawn point upon initial world load. A nether island is also created.
+The `skyvoid_island_standard` data pack generates a standard skyblock island at the world spawn point upon initial world load. A nether island is also created.
 
 ### Starter Island
 This island will generate with 54 dirt, 26 grass blocks, 1 bedrock (at world spawn), an oak tree, and a chest with an ice block and bucket of lava. 
