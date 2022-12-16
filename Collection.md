@@ -1,0 +1,39 @@
+This page outlines all of the data packs available for download. For information on how to download and install these data packs, visit the [Installation page][wiki-installation].
+
+# Worldgen
+The worldgen data packs are used to infinitely generate a void world. These should be installed upon creating the world. Only one of these should be installed at a time.
+
+All of these data packs will generate an infinite void world with properties akin to the [original SkyBlock](https://skyblock.net/). This means all structures (that matter) will generate with their bounding boxes at the same location as if the world with the same seed was generated with normal terrain. For most of the available packs, end portals and sculks sensors generate in the world to allow players to enter the end and obtain sculk.
+
+- ### Default
+  The `skyvoid_worldgen` data pack will generate an end portal and sculk sensors around the world. Lava is unobtainable unless the player starts with lava or an alternate way to get lava is implemented.
+- ### Lava Pit under End Portal
+  The `skyvoid_worldgen_full_lava` data pack will generate a 3x3 pit of lava beneath end portals. 
+- ### Single Lava under End Portal
+  The `skyvoid_worldgen_single_lava` data pack will generate a single source of lava beneath end portals. 
+- ### Stronghold Portal Room
+  The `skyvoid_worldgen_portal_room` data pack generate the full stronghold portal room which has 15 lava and a silverfish spawner. 
+- ### Completely Empty
+  The `skyvoid_worldgen_empty` data pack generates a fully void world in which no blocks or entities will generate.
+
+# Starter Islands
+The starter island data packs are used to create an island upon world load. These should be installed upon creating the world. If they are added after one of the worldgen data packs generates the world, an island will not generate. Only one of these should be installed at a time.
+
+- ### Standard SkyBlock
+  The `skyvoid_island_standard` data pack generates a standard skyblock island at the world spawn point upon initial world load. A nether island is also created.
+
+- ### One Block
+  The `skyvoid_island_oneblock` data pack will generate a single grass block in a snowy taiga biome upon initial world load. 
+
+# Extras
+The extra data packs are custom packs that make more things possible or easier. Any of these can be installed alongside each other.
+
+- ### Vanilla One Block Starter
+  The `skyvoid_vanilla_oneblock_starter` data pack will facilitate the start of Vanilla One Block
+
+- ### BPRMode4
+  This is a WIP "modded" skyblock experience that relies on [Gamemode 4](https://gm4.co) for custom mechanics.
+
+
+
+[wiki-installation]: <https://github.com/BluePsychoRanger/SkyBlock_Collection/wiki/Installation> "installation instructions"
