@@ -1,10 +1,13 @@
-# SkyBlock Data Packs
-This is a collection of data packs to generate and play SkyBlock
-## [Worldgen](https://github.com/BluePsychoRanger/SkyBlock_Collection/blob/main/worldgen)
-The worldgen data packs are used to infinitely generate a void world. These should be installed upon creating the world. Only one of these should be installed at a time.
+## About
+This is a collection of data packs to generate and play SkyBlock. The main focus of this collection is the void worldgen which allows the world to generate a proper void world with proper structure bounding boxes (aka NOT at the bottom of the world). This was made to mimic the [original skyblock](https://skyblock.net) in which you can load up a world with the same seed and the locations of important things will be in the same place in the void world.
 
-## [Starter Islands](https://github.com/BluePsychoRanger/SkyBlock_Collection/blob/main/starter_islands)
-The starter island data packs are used to create an island upon world load. These should be installed upon creating the world. If they are added after one of the worldgen data packs generates the world, an island will not generate. Only one of these should be installed at a time.
+## Download and Installation
+Downloads can be found in the [Github release][gh-release]. Installation instructions can be found in the [Installation page][wiki-installation]
 
-## [Extras](https://github.com/BluePsychoRanger/SkyBlock_Collection/blob/main/extras)
-The extra data packs are custom packs that make more things possible or easier. Any of these can be installed alongside each other.
+Data Packs in this Collection
+A list of all the available data packs can be found in the [Collection page][wiki-collection]. There are a variety of worldgen options and some starter island options. In the future there will be more data packs that improve the sky block experience.
+
+
+[gh-release]: <https://github.com/BluePsychoRanger/SkyBlock_Collection/releases/latest> "latest GitHub release page"
+[wiki-installation]: <https://github.com/BluePsychoRanger/SkyBlock_Collection/wiki/Downloads-and-Installation> "installation page"
+[wiki-collection]: <https://github.com/BluePsychoRanger/SkyBlock_Collection/wiki/Collection> "collection page"
