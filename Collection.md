@@ -36,4 +36,4 @@ The extra data packs are custom packs that make more things possible or easier. 
 
 
 
-[wiki-installation]: <https://github.com/BluePsychoRanger/SkyBlock_Collection/wiki/Installation> "installation instructions"
+[wiki-installation]: <https://github.com/BluePsychoRanger/SkyBlock_Collection/wiki/Downloads-and-Installation> "installation instructions"
