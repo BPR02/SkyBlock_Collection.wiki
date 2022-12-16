@@ -11,4 +11,4 @@ The nether island will generate with 40 netherrack, 7 crimson nylium, 7 warped n
 ![Nether Island](https://raw.githubusercontent.com/BluePsychoRanger/SkyBlock_Collection/main/starter_islands/skyvoid_standard_skyblock/nether.png)
 
 ### Dependencies
-[Sky Void Worldgen](https://github.com/BluePsychoRanger/SkyBlock_Collection/wiki/Collection#Worldgen) must be installed alongside this data pack. 
+[Sky Void Worldgen](https://github.com/BluePsychoRanger/SkyBlock_Collection/wiki/Void-Worldgen) must be installed alongside this data pack. 
