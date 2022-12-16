@@ -3,7 +3,7 @@ This page outlines all of the data packs available for download. For information
 # Worldgen
 The worldgen data packs are used to infinitely generate a void world. These should be installed upon creating the world. Only one of these should be installed at a time. 
 
-All of these data packs will generate an infinite void world with properties akin to the [original SkyBlock](https://skyblock.net/). This means all structures (that matter) will generate with their bounding boxes at the same location as if the world with the same seed was generated with normal terrain. For most of the available packs, end portals and sculks sensors generate in the world to allow players to enter the end and obtain sculk. The differences are outlined here, but for more details, visit the [Void Worldgen page][wiki-worldgen]
+All of these data packs will generate an infinite void world with properties akin to the [original SkyBlock](https://skyblock.net/). This means all structures (that matter) will generate with their bounding boxes at the same location as if the world with the same seed was generated with normal terrain. For most of the available packs, end portals and sculks sensors generate in the world to allow players to enter the end and obtain sculk. The differences are outlined here, but for more details, visit the [Void Worldgen page][wiki-worldgen].
 
 - ### Default
   The `skyvoid_worldgen` data pack will generate an end portal and sculk sensors around the world. Lava is unobtainable unless the player starts with lava or an alternate way to get lava is implemented.
@@ -36,7 +36,9 @@ The extra data packs are custom packs that make more things possible or easier. 
 
 
 
+
+
 [wiki-installation]: <https://github.com/BluePsychoRanger/SkyBlock_Collection/wiki/Downloads-and-Installation> "installation instructions"
-[wiki-worldgen]: <https://github.com/BluePsychoRanger/SkyBlock_Collection/wiki/Void-Worldgen "worldgen features"
-[wiki-vanilla-oneblock]: <https://github.com/BluePsychoRanger/SkyBlock_Collection/wiki/Vanilla-One-Block "vanilla one block"
-[wiki-standard-skyblock]: <https://github.com/BluePsychoRanger/SkyBlock_Collection/wiki/Standard-SkyBlock "standard sky block"
+[wiki-worldgen]: <https://github.com/BluePsychoRanger/SkyBlock_Collection/wiki/Void-Worldgen> "worldgen features"
+[wiki-vanilla-oneblock]: <https://github.com/BluePsychoRanger/SkyBlock_Collection/wiki/Vanilla-One-Block> "vanilla one block"
+[wiki-standard-skyblock]: <https://github.com/BluePsychoRanger/SkyBlock_Collection/wiki/Standard-SkyBlock> "standard sky block"
