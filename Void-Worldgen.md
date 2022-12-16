@@ -8,6 +8,7 @@ For most of the worldgen options, structures that are important in SkyBlock will
 - **Pillager Outposts** will generate with the same bounding box with any allays that normally generate
 - **Strongholds** will only generate an entrance end portal with some filled eyes (though it won't match with a normal world with the same seed)
   - Depending on the specific pack, end portals will generate with different levels of lava below the end portal.
+    - `skyvoid_worldgen` has no generated lava in the world
     - `skyvoid_worldgen_full_lava` has a 3x3 pit of lava below the portal
     - `skyvoid_worldgen_single_lava` has a single lava source below the portal
     - `sky_void_worldgen_portal_room` will generate with the entire portal room with 15 lava and a silverfish spawner
