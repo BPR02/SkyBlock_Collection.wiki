@@ -1,9 +1,9 @@
 This page outlines all of the data packs available for download. For information on how to download and install these data packs, visit the [Installation page][wiki-installation].
 
 # Worldgen
-The worldgen data packs are used to infinitely generate a void world. These should be installed upon creating the world. Only one of these should be installed at a time.
+The worldgen data packs are used to infinitely generate a void world. These should be installed upon creating the world. Only one of these should be installed at a time. 
 
-All of these data packs will generate an infinite void world with properties akin to the [original SkyBlock](https://skyblock.net/). This means all structures (that matter) will generate with their bounding boxes at the same location as if the world with the same seed was generated with normal terrain. For most of the available packs, end portals and sculks sensors generate in the world to allow players to enter the end and obtain sculk.
+All of these data packs will generate an infinite void world with properties akin to the [original SkyBlock](https://skyblock.net/). This means all structures (that matter) will generate with their bounding boxes at the same location as if the world with the same seed was generated with normal terrain. For most of the available packs, end portals and sculks sensors generate in the world to allow players to enter the end and obtain sculk. The differences are outlined here, but for more details, visit the [Void Worldgen page][wiki-worldgen]
 
 - ### Default
   The `skyvoid_worldgen` data pack will generate an end portal and sculk sensors around the world. Lava is unobtainable unless the player starts with lava or an alternate way to get lava is implemented.
@@ -20,16 +20,16 @@ All of these data packs will generate an infinite void world with properties aki
 The starter island data packs are used to create an island upon world load. These should be installed upon creating the world. If they are added after one of the worldgen data packs generates the world, an island will not generate. Only one of these should be installed at a time.
 
 - ### Standard SkyBlock
-  The `skyvoid_island_standard` data pack generates a standard skyblock island at the world spawn point upon initial world load. A nether island is also created.
+  The `skyvoid_island_standard` data pack generates a standard skyblock island at the world spawn point upon initial world load. A nether island is also created. For more info on the island structures, visit the [Standard Skyblock page][wiki-standard-skyblock].
 
 - ### One Block
-  The `skyvoid_island_oneblock` data pack will generate a single grass block in a snowy taiga biome upon initial world load. 
+  The `skyvoid_island_oneblock` data pack will generate a single grass block in a snowy taiga biome upon initial world load. For more info on this variant, visit the [Vanilla One Block page][wiki-vanilla-oneblock]
 
 # Extras
 The extra data packs are custom packs that make more things possible or easier. Any of these can be installed alongside each other.
 
 - ### Vanilla One Block Starter
-  The `skyvoid_vanilla_oneblock_starter` data pack will facilitate the start of Vanilla One Block
+  The `skyvoid_vanilla_oneblock_starter` data pack will facilitate the start of [Vanilla One Block][wiki-vanilla-oneblock]
 
 - ### BPRMode4
   This is a WIP "modded" skyblock experience that relies on [Gamemode 4](https://gm4.co) for custom mechanics.
@@ -37,3 +37,6 @@ The extra data packs are custom packs that make more things possible or easier. 
 
 
 [wiki-installation]: <https://github.com/BluePsychoRanger/SkyBlock_Collection/wiki/Downloads-and-Installation> "installation instructions"
+[wiki-worldgen]: <https://github.com/BluePsychoRanger/SkyBlock_Collection/wiki/Void-Worldgen "worldgen features"
+[wiki-vanilla-oneblock]: <https://github.com/BluePsychoRanger/SkyBlock_Collection/wiki/Vanilla-One-Block "vanilla one block"
+[wiki-standard-skyblock]: <https://github.com/BluePsychoRanger/SkyBlock_Collection/wiki/Standard-SkyBlock "standard sky block"
