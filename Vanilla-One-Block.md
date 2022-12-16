@@ -10,7 +10,7 @@ A single grass block will generate in a Snowy Taiga biome at Y=-64. The calculat
 The [Quick Start](https://github.com/BluePsychoRanger/SkyBlock_Collection/wiki/Vanilla-One-Block#Starter-Pack) data pack can be installed alongside this data pack to speed up the initial grind at the begining of the playthrough. 
 
 ### Dependencies
-[Sky Void Worldgen](https://github.com/BluePsychoRanger/SkyBlock_Collection/wiki/Collection#Worldgen) must be installed alongside this data pack. 
+[Sky Void Worldgen](https://github.com/BluePsychoRanger/SkyBlock_Collection/wiki/Void-Worldgen) must be installed alongside this data pack. 
 
 
 # Starter Pack
