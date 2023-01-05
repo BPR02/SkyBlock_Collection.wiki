@@ -15,10 +15,13 @@ For most of the worldgen options, structures that are important in SkyBlock will
 - **Witch Huts** will generate with the same bounding box (witch farms can be built as normal)
 - **Mansions** will generate any allays that would generate in a normal world
 - **Nether Fortresses** will generate with the same bounding box
-- **End Cities** will generate any shulkers and elytra item frames that normally generate
+- **End Cities** will generate any shulkers and ships that would generate in a normal world
 
 ### The End Dimension
 In the end dimension, the obsidian pillars and the exit end portal generate as normal. When a player goes through an end gateway, a small end island will still generate, but the rest of the outer end islands will not.
+
+### End City Ships
+By default, end city ships will generate in its entirety. This means the elytra, dragon head, and end city treasure will generate along with the rest of the blocks. There is an optional data pack to disable the end city ship block generation. Installing this pack will generate only the shulkers and floating elytra item frame.
 
 ## Completely Empty Worldgen
 The `skyvoid_worldgen_empty` data pack generates the world with no blocks or entities, essentially creating a blank biome map with structure bounding boxes. In the end dimension, the the exit end portal generate as normal. When a player goes through an end gateway, a small end island will still generate, but the rest of the outer end islands will not. The obsidian pillars and end crystals do not generate when first entering the end, but will generate when respawning the dragon.
