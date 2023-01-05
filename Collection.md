@@ -31,6 +31,9 @@ The extra data packs are custom packs that make more things possible or easier. 
 - ### Vanilla One Block Starter
   The `skyvoid_vanilla_oneblock_starter` data pack will facilitate the start of [Vanilla One Block][wiki-vanilla-oneblock]
 
+- ### No End Ships
+  The `skyvoid_no_end_ship` data pack will remove the blocks of the end city ships, generating only the shulkers and floating elytra item frame instead.
+
 - ### BPRMode4
   This is a WIP "modded" skyblock experience that relies on [Gamemode 4](https://gm4.co) for custom mechanics.
 
