@@ -1,5 +1,5 @@
 # Vanilla One Block
-Vanilla One Block is a sky block concept created by [Pinu](https://www.youtube.com/watch?v=66q2bgLwWLs). In this variation of sky block, you spawn on a single grass block in a snowy taiga biome. The `skyvoid_island_oneblock` data pack generates the single block in the taiga upon initial world load. Pinu's playthrough uses the `skyvoid_worldgen_portal_room` variation of worldgen which generates an entire portal room at the location of strongholds.
+Vanilla One Block is a sky block concept theorized by [Jokeypokey](https://www.youtube.com/watch?v=VN-_kQfbkm4) and played through by [Pinu](https://www.youtube.com/watch?v=66q2bgLwWLs). In this variation of sky block, you spawn on a single grass block in a snowy taiga biome. The `skyvoid_island_oneblock` data pack generates the single block in the taiga upon initial world load. Pinu's playthrough uses the `skyvoid_worldgen_portal_room` variation of worldgen which generates an entire portal room at the location of strongholds.
 
 ### Starter Island
 A single grass block will generate in a Snowy Taiga biome at Y=-64. The calculations are intensive, so to prevent the game from crashing, some worlds will fail to generate the island.
