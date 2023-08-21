@@ -28,6 +28,9 @@ The starter island data packs are used to create an island upon world load. Thes
 # Extras
 The extra data packs are custom packs that make more things possible or easier. Any of these can be installed alongside each other.
 
+- ### Sky Void Additions
+  The `skyvoid_additions` data pack adds new mechanics to obtain normally unobtainable items and mobs
+
 - ### Vanilla One Block Starter
   The `skyvoid_vanilla_oneblock_starter` data pack will facilitate the start of [Vanilla One Block][wiki-vanilla-oneblock]
 
