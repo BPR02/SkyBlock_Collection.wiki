@@ -73,6 +73,9 @@ Magma cubes will engulf stone, deepslate, and netherrack and convert them into o
 ### Burnt Husks Create Sand
 Husks that die on fire will convert dirt into sand below them, and coarse dirt into red sand
 
+### Silverfish from Lightning  
+Stone, cobblestone, and deepslate struck by nearby lightning will become infested with silverfish
+
 ### Shear Big Dripleaves
 Mining the top big dripleaf with shears can drop small dripleaves
 
