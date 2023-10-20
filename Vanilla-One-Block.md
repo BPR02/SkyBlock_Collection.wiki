@@ -4,7 +4,7 @@ Vanilla One Block is a sky block concept theorized by [Jokeypokey](https://www.y
 ### Starter Island
 A single grass block will generate in a Snowy Taiga biome at Y=-64. The calculations are intensive, so to prevent the game from crashing, some worlds will fail to generate the island.
 
-![Island](https://raw.githubusercontent.com/BluePsychoRanger/SkyBlock_Collection/main/starter_islands/skyvoid_vanilla_oneblock/pack.png)
+![Island](https://raw.githubusercontent.com/BluePsychoRanger/SkyBlock_Collection/main/src/packs/starter_islands/skyvoid_vanilla_oneblock/pack.png)
 
 ### Optional Features
 The [Quick Start](https://github.com/BluePsychoRanger/SkyBlock_Collection/wiki/Vanilla-One-Block#Starter-Pack) data pack can be installed alongside this data pack to speed up the initial grind at the begining of the playthrough. 
