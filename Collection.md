@@ -25,8 +25,14 @@ The starter island data packs are used to create an island upon world load. Thes
 - ### One Block
   The `skyvoid_island_oneblock` data pack will generate a single grass block in a snowy taiga biome upon initial world load. For more info on this variant, visit the [Vanilla One Block page][wiki-vanilla-oneblock]
 
+- ### Dirt Only
+  The `skyvoid_island_only_dirt` data pack will generate a classic skyblock island (without the chest or tree) in a snowy taiga biome upon initial world load. This is similar to One Block, but makes the game less grindy since death is not required to progress.
+
 # Extras
 The extra data packs are custom packs that make more things possible or easier. Any of these can be installed alongside each other.
+
+- ### Sky Void Additions
+  The `skyvoid_advancements` data pack rearranges the advancement tabs to better suit skyblock progression and adds some extra advancements.
 
 - ### Sky Void Additions
   The `skyvoid_additions` data pack adds new mechanics to obtain normally unobtainable items and mobs
