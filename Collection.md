@@ -14,7 +14,9 @@ All of these data packs will generate an infinite void world with properties aki
 - ### Stronghold Portal Room
   The `skyvoid_worldgen_portal_room` data pack generate the full stronghold portal room which has 15 lava and a silverfish spawner. 
 - ### Completely Empty
-  The `skyvoid_worldgen_empty` data pack generates a fully void world in which no blocks or entities will generate.
+  The `skyvoid_worldgen_empty` data pack generates a fully void world in which no blocks or entities will generate. 
+- ### Structures
+  The `skyvoid_worldgen_structures` data pack generates a fully void world except for structures. Structure blocks, entities, and bounding boxes will generate in the world in the same locations as a normal world.
 
 # Starter Islands
 The starter island data packs are used to create an island upon world load. These should be installed upon creating the world. If they are added after one of the worldgen data packs generates the world, an island will not generate. Only one of these should be installed at a time.
@@ -43,6 +45,12 @@ The extra data packs are custom packs that make more things possible or easier. 
 - ### No End Ships
   The `skyvoid_no_end_ship` data pack will remove the blocks of the end city ships, generating only the shulkers and floating elytra item frame instead.
 
+- ### Sand Island
+  The `skyvoid_sand_island` will generate a floating sand island near 0 0 containing a cactus and chest with loot. For more info about the island loot, visit the [Sand Island page][wiki-sand-island].
+
+- ### Biome Islands
+  The `skyvoid_biome_islands` data pack will generate sparse biome-themed islands throughout the world. For more info about the specific islands, visit the [Biome Islands page][wiki-biome-islands].
+
 - ### BPRMode4
   This is a WIP "modded" skyblock experience that relies on [Gamemode 4](https://gm4.co) for custom mechanics.
 
@@ -54,3 +62,5 @@ The extra data packs are custom packs that make more things possible or easier. 
 [wiki-worldgen]: <https://github.com/BluePsychoRanger/SkyBlock_Collection/wiki/Void-Worldgen> "worldgen features"
 [wiki-vanilla-oneblock]: <https://github.com/BluePsychoRanger/SkyBlock_Collection/wiki/Vanilla-One-Block> "vanilla one block"
 [wiki-standard-skyblock]: <https://github.com/BluePsychoRanger/SkyBlock_Collection/wiki/Standard-SkyBlock> "standard sky block"
+[wiki-sand-island]: <https://github.com/BluePsychoRanger/SkyBlock_Collection/wiki/Sand-Island> "sand island"
+[wiki-biome-islands]: <https://github.com/BluePsychoRanger/SkyBlock_Collection/wiki/Biome-Islands> "biome islands"
