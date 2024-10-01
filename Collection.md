@@ -54,7 +54,11 @@ The extra data packs are custom packs that make more things possible or easier. 
 - ### BPRMode4
   This is a WIP "modded" skyblock experience that relies on [Gamemode 4](https://gm4.co) for custom mechanics.
 
-
+# Compatibility Patches
+Data packs that add or modify biomes can be made compatible with this data pack by installing an additional compatibility pack. The following compatibility patches are available:
+- Terralith
+- Nullscape
+- Amplified Nether
 
 
 
