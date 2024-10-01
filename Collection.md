@@ -70,6 +70,5 @@ The worldgen tries to accommodate other data packs. For more info about compatib
 [wiki-vanilla-oneblock]: <https://github.com/BluePsychoRanger/SkyBlock_Collection/wiki/Vanilla-One-Block> "vanilla one block"
 [wiki-standard-skyblock]: <https://github.com/BluePsychoRanger/SkyBlock_Collection/wiki/Standard-SkyBlock> "standard sky block"
 [wiki-sand-island]: <https://github.com/BluePsychoRanger/SkyBlock_Collection/wiki/Sand-Island> "sand island"
-[wiki-biome-islands]: <https://github.com/BluePsychoRanger/SkyBlock_Collection/wiki/Biome-Islands> "biome islands"
-[wiki-biome-islands]: <https://github.com/BluePsychoRanger/SkyBlock_Collection/wiki/Biome-Islands> "biome islands"
+[wiki-biome-islands]: <https://github.com/BluePsychoRanger/SkyBlock_Collection/wiki/Sky-Biome-Islands> "biome islands"
 [wiki-compatibility]: <https://github.com/BluePsychoRanger/SkyBlock_Collection/wiki/Compatibility> "compatibility"
