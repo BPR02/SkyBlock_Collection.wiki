@@ -1,7 +1,7 @@
-# Sand Island
-This data pack adds a floating sand island that generates near 0 0. The sand island is made up of 27 sand blocks, a cactus, and a chest containing useful items.
+# Generation
+This data pack adds a floating sand island that generates near 0 0. The sand island is made up of 27 sand blocks, a cactus, and a chest containing useful items. The only way for a data pack to create floating sand is to create it with worldgen which is why this data pack cannot guarantee placing the sand island relative to the spawn point.
 
-## Chest Contents
+# Chest Contents
 The chest on the island contains the following items:
 - 10 Obsidian
 - 1 Sweet Berry
