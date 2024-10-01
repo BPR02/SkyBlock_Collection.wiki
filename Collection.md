@@ -56,9 +56,12 @@ The extra data packs are custom packs that make more things possible or easier. 
 
 # Compatibility Patches
 Data packs that add or modify biomes can be made compatible with this data pack by installing an additional compatibility pack. The following compatibility patches are available:
-- #### Terralith (`skyvoid_compat_terralith`)
-- #### Nullscape (`skyvoid_compat_nullscape`)
-- #### Amplified Nether (`skyvoid_compat_amplified_nether`)
+- ### Terralith
+  `skyvoid_compat_terralith`
+- ### Nullscape
+  `skyvoid_compat_nullscape`
+- ### Amplified Nether
+  `skyvoid_compat_amplified_nether`
 
 
 
