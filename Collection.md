@@ -55,7 +55,7 @@ The extra data packs are custom packs that make more things possible or easier. 
   This is a WIP "modded" skyblock experience that relies on [Gamemode 4](https://gm4.co) for custom mechanics.
 
 # Compatibility Patches
-Data packs that add or modify biomes can be made compatible with this data pack by installing an additional compatibility pack. The following compatibility patches are available:
+The worldgen tries to accommodate other data packs. For more info about compatibility with other packs, visit the [Compatibility page][wiki-compatibility]. Data packs that add or modify biomes are not automatically supported but can be made compatible by installing an additional compatibility pack. The following compatibility patches are available:
 - ### Terralith
   `skyvoid_compat_terralith`
 - ### Nullscape
@@ -71,3 +71,5 @@ Data packs that add or modify biomes can be made compatible with this data pack 
 [wiki-standard-skyblock]: <https://github.com/BluePsychoRanger/SkyBlock_Collection/wiki/Standard-SkyBlock> "standard sky block"
 [wiki-sand-island]: <https://github.com/BluePsychoRanger/SkyBlock_Collection/wiki/Sand-Island> "sand island"
 [wiki-biome-islands]: <https://github.com/BluePsychoRanger/SkyBlock_Collection/wiki/Biome-Islands> "biome islands"
+[wiki-biome-islands]: <https://github.com/BluePsychoRanger/SkyBlock_Collection/wiki/Biome-Islands> "biome islands"
+[wiki-compatibility]: <https://github.com/BluePsychoRanger/SkyBlock_Collection/wiki/Compatibility> "compatibility"
