@@ -149,7 +149,7 @@ Lava can be bought for 5 emeralds
 **Requires Additional Wandering Trades*
 
 ###  Lava Bucket Gifts
-Weaponsmiths will gift lava buckets
+Toolsmiths will gift lava buckets
 
 ### Nether Wart Bartering
 Piglins will barter nether wart for gold ingots
